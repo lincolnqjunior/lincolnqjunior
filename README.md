@@ -1,16 +1,13 @@
-## Hi there 👋
+### Olá, eu sou o Lincoln
 
-<!--
-**lincolnqjunior/lincolnqjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Arquiteto de software e IA na Living. Projeto sistemas críticos (faturamento, integração fiscal, mensageria) e levo agentes de IA para dentro do fluxo de entrega, da reunião ao código em produção.
 
-Here are some ideas to get you started:
+- **Como penso arquitetura:** implantável e testável primeiro, decisões registradas em ADR, sem prender o cliente a um fornecedor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Hi, I'm Lincoln
+
+Software and AI architect at Living. I design critical systems (billing, tax integration, messaging) and bring AI agents into the delivery flow, from meeting to code in production.
+
+- **How I think about architecture:** deployable and testable first, decisions recorded as ADRs, no vendor lock-in for the client.
